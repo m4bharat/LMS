@@ -86,6 +86,9 @@ namespace LotteryAPI.Migrations
                     b.Property<DateTime>("CreatedOn")
                         .HasColumnType("datetime2");
 
+                    b.Property<int?>("DisplayOrder")
+                        .HasColumnType("int");
+
                     b.Property<string>("DrawContestNumbers")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");

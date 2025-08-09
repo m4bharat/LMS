@@ -19,5 +19,7 @@
         public DateTime ContestDrawTime { get; set; }
         public int ContestNumberOfWinners { get; set; }
         public string DrawContestNumbers { get; set; }
+        public int? DisplayOrder { get; set; }
+
     }
 }

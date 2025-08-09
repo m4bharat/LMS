@@ -3,7 +3,7 @@ using UserIdentity.Service.Entities;
 
 namespace LotteryAPI.LotteryBusiness.DTOs
 {
-    public class CreateLotteryRequestDto
+    public class BuyLotteryRequestDto
     {
         public int UserId { get; set; }
         public string PaymentTransactionId { get; set; }
