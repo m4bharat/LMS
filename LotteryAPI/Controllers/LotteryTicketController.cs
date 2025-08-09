@@ -22,7 +22,7 @@ namespace LotteryAPI.Controllers
         }
         // POST: api/<LotteryTicketController>
         [HttpPost]
-        public async Task<BuyLotteryResponseDto> BuyLotteryTicket(CreateLotteryRequestDto req)
+        public async Task<BuyLotteryResponseDto> BuyLotteryTicket(BuyLotteryRequestDto req)
         {
             return await _LotteryNumbersService.BuyLotteryTicketAsync(req);
         }

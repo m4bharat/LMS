@@ -40,7 +40,7 @@ namespace UserIdentity.Service.Services
 
         public AuthenticateResponse Authenticate(AuthenticateRequest model)
         {
-            var user = _context.Users.SingleOrDefault(x => x.EmailId == model.Username);
+            var user = _context.Users.SingleOrDefault(x => x.EmailId == model.Username || x.PhoneNumber == model.Username);
 
             // validate
             if (user == null || !BCryptNet.Verify(model.Password, user.PasswordHash))

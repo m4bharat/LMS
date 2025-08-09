@@ -17,7 +17,7 @@ namespace LotteryAPI.LotteryBusiness.Service
             _contestDetailRepo = contestDetailRepo as ContestDetailRepo;
         }
 
-        public async Task<BuyLotteryResponseDto> BuyLotteryTicketAsync(CreateLotteryRequestDto param)
+        public async Task<BuyLotteryResponseDto> BuyLotteryTicketAsync(BuyLotteryRequestDto param)
         {
             BuyLotteryResponseDto resp = new BuyLotteryResponseDto();
             try

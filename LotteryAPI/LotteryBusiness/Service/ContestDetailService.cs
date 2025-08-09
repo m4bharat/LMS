@@ -57,7 +57,7 @@ namespace LotteryAPI.LotteryBusiness.Service
         public async Task<List<ContestDetailResponseDto>> GetLiveContestListAsync()
         {
             var data = await _contestDetailRepo.FindAsync(x => x.IsActive);
-            return EntityToDto(data.ToList());
+            return EntityToDto(data.OrderBy(x => x.DisplayOrder).ToList());
         }
 
         private List<ContestDetailResponseDto> EntityToDto(List<ContestDetail> data)
@@ -85,6 +85,7 @@ namespace LotteryAPI.LotteryBusiness.Service
                     ContestNumberOfWinners = d.ContestNumberOfWinners,
                     //IsResultPublished = d.IsResultPublished,
                     DrawContestNumbers = d.DrawContestNumbers,
+                    DisplayOrder = d.DisplayOrder
                 });
 
             }
